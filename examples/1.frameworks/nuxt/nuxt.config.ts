@@ -13,4 +13,9 @@ export default defineNuxtConfig({
       crawlLinks: true,
     },
   },
+  experimental: {
+    componentIslands: {
+      selectiveClient: 'deep',
+    },
+  },
 })

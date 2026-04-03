@@ -12,6 +12,7 @@ useSeoMeta({
     <h1 class="text-3xl font-bold mb-2">
       Comark Blog
     </h1>
+    Visit <NuxtLink to="/server-component">this page!</NuxtLink>
     <p class="text-gray-500 dark:text-gray-400 mb-8">
       A blog built with
       <a
