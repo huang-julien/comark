@@ -10,9 +10,16 @@
   },
   "dependencies": {
     "@comark/nuxt": "latest",
+    "@comark/vue": "latest",
     "@nuxt/ui": "^4.6.0",
+    "@shikijs/langs": "^4.0.2",
+    "@shikijs/themes": "^4.0.2",
+    "comark": "latest",
     "nuxt": "^4.4.2",
     "shiki": "^4.0.2",
     "tailwindcss": "^4.2.2"
+  },
+  "devDependencies": {
+    "rolldown-string": "^0.3.0"
   }
 }

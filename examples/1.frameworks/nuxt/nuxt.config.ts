@@ -14,8 +14,6 @@ export default defineNuxtConfig({
     },
   },
   experimental: {
-    componentIslands: {
-      selectiveClient: 'deep',
-    },
+    componentIslands: true
   },
 })

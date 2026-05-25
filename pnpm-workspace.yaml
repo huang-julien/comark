@@ -5,3 +5,9 @@ packages:
 
 ignoredBuiltDependencies:
   - sharp
+
+patchedDependencies:
+  '@nuxt/kit@4.4.2': patches/@nuxt__kit@4.4.2.patch
+  '@nuxt/nitro-server@4.4.2': patches/@nuxt__nitro-server@4.4.2.patch
+  '@nuxt/vite-builder@4.4.2': patches/@nuxt__vite-builder@4.4.2.patch
+  nuxt@4.4.2: patches/nuxt@4.4.2.patch

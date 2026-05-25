@@ -5,7 +5,7 @@ import type { Plugin, ResolvedConfig } from 'vite'
 import type { ElementNode, DirectiveNode, TransformContext } from '@vue/compiler-core'
 import { existsSync } from 'node:fs'
 
-const runtimeDir = fileURLToPath(new URL('./utils', import.meta.url))
+const runtimeDir = fileURLToPath(new URL('./utils', import.meta.url)).replace(/\\/g, '/')
 
 function viteComarkSlot(node: ElementNode, context: TransformContext) {
   const isVueSlotWithUnwrap = node.tag === 'slot'

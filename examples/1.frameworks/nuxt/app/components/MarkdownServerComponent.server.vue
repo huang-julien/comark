@@ -24,12 +24,13 @@ const plugins = [
 ]
 
 const tree = await parse(data.value.toString(), { plugins })
+console.log('Parsed tree:', tree)
 </script>
 
 <template>
   <div>
     Tree: {{ tree }}
     ----
-    <ComarkRenderer nuxt-client v-if="tree" :tree="tree" />
+    <ComarkRenderer v-load-client v-if="tree" :tree="tree" />
   </div>
 </template>

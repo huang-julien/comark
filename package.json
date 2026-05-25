@@ -28,7 +28,7 @@
     "benchmark": "pnpm --filter comark run benchmark",
     "docs": "nuxt dev --extends docus docs",
     "prepack": "pnpm build && pnpm sync-plugins",
-    "stub": "pnpm --parallel --filter './packages/**' run stub && pnpm sync-plugins",
+    "stub": "pnpm --parallel --filter \"./packages/*\" run stub && pnpm sync-plugins",
     "sync-plugins": "node scripts/sync-plugins.mjs",
     "dev:packages": "pnpm --parallel --filter './packages/**' run dev",
     "build": "pnpm build:comark && pnpm --filter './packages/**' run build && pnpm sync-plugins",
@@ -70,5 +70,8 @@
     "@comark/html": "workspace:*",
     "@comark/ansi": "workspace:*",
     "@unhead/vue": "^2.1.12"
+  },
+  "dependencies": {
+    "vue-onigiri": "^0.3.2"
   }
 }
